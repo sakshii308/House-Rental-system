@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment Successful</title>
+    <link rel="stylesheet" href="payment_s.css">
+</head>
+<body>
+    <div class="container">
+        <div class="receipt-card">
+            <!-- Success Icon -->
+            <div class="success-icon">
+                <svg width="80" height="80" viewBox="0 0 24 24" fill="none">
+                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" 
+                          fill="#28a745"/>
+                </svg>
+            </div>
+
+            <!-- Success Message -->
+            <h1>Payment Successful!</h1>
+            <p class="success-message">Thank you for your payment. Your transaction has been completed successfully.</p>
+
+            <!-- Receipt Details -->
+            <div class="receipt-details">
+                <div class="detail-row">
+                    <span class="label">Transaction ID:</span>
+                    <span class="value" id="transaction-id">TXN_000000</span>
+                </div>
+                <div class="detail-row">
+                    <span class="label">Amount Paid:</span>
+                    <span class="value" id="amount">$0.00</span>
+                </div>
+                <div class="detail-row">
+                    <span class="label">Date & Time:</span>
+                    <span class="value" id="date-time">Loading...</span>
+                </div>
+                <div class="detail-row">
+                    <span class="label">Status:</span>
+                    <span class="value status-completed">Completed</span>
+                </div>
+                <div class="detail-row">
+                    <span class="label">Payment Method:</span>
+                    <span class="value">Credit Card</span>
+                </div>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="action-buttons">
+                <button class="btn btn-primary" onclick="printReceipt()">Print Receipt</button>
+                <button class="btn btn-secondary" onclick="goHome()">Back to Home</button>
+            </div>
+
+            <!-- Additional Info -->
+            <div class="additional-info">
+                <p>A confirmation email has been sent to your registered email address.</p>
+                <p>For any queries, contact support@houserental.com</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="payment_s.js"></script>
+</body>
+</html>

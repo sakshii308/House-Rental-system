@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>House Rental Inquiry</title>
+    <link rel="stylesheet" href="Inquiry.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Inquire About a Rental Property</h1>
+        <form id="inquiryForm">
+            <div class="form-group">
+                <label for="name">Your Name:</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Your Email:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone" name="phone">
+            </div>
+            <div class="form-group">
+                <label for="propertyId">Property ID (if known):</label>
+                <input type="text" id="propertyId" name="propertyId">
+            </div>
+            <div class="form-group">
+                <label for="message">Your Message:</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+            </div>
+            <button type="submit">Submit Inquiry</button>
+        </form>
+        <div id="formStatus"></div>
+    </div>
+    <script src="Inquiry.js"></script>
+</body>
+</html>
